@@ -1,0 +1,21 @@
+{
+  "name": "observer-universe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OBSERVER — Reality Is a Consequence of Observation. A playable experimental 3D computational universe.",
+  "scripts": {
+    "build": "pnpm -r build",
+    "build:sim": "pnpm --filter @observer/simulation build",
+    "build:server": "pnpm --filter @observer/server build",
+    "build:web": "pnpm --filter @observer/web build",
+    "test": "pnpm --filter @observer/simulation test",
+    "dev": "pnpm --parallel --filter @observer/server --filter @observer/web dev",
+    "dev:web": "pnpm --filter @observer/web dev",
+    "dev:server": "pnpm --filter @observer/server dev",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "packageManager": "pnpm@12.21.0"
+}
